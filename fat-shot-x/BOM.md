@@ -5,7 +5,7 @@
 ✅ значит, что позиция взята из руководства автора. ⚠️ значит, что это моя оценка: в загруженных файлах её нет, её нужно сверить.
 Цены примерные, в евро. Ссылки ведут на поиск, а не на конкретный лот.
 
-> **Обновлено 06.12.2026.** Крепёж конуса и фокусировочного экрана добавлен со страниц автора: [Parametric lens cone](https://www.printables.com/model/1578373-parametric-lens-cone-for-fat-shot-x) и [Focusing screen](https://www.printables.com/model/1578550-focusing-screen-for-fat-shot-x). Сами файлы этих двух проектов в папку ещё не загружены: скачайте с первой страницы папки «Common parts», «Additional parts», «Schneider SA 90 mm f8» и руководство по сборке конуса, со второй все файлы экрана.
+> **Обновлено 06.12.2026.** Крепёж конуса и фокусировочного экрана добавлен со страниц автора: [Parametric lens cone](https://www.printables.com/model/1578373-parametric-lens-cone-for-fat-shot-x) и [Focusing screen](https://www.printables.com/model/1578550-focusing-screen-for-fat-shot-x). [Архивы обоих проектов и руководство по сборке конуса](../original/README.md) находятся в папке `original/`. Для этой сборки выберите Schneider SA 90 mm f8 и плату Copal 0.
 
 ## 1. Пластик (Bambu Lab)
 
